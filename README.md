@@ -1,104 +1,38 @@
 <div align="center">
 
-<img src="https://github.com/SaadRiaz99.png?size=180" width="130" alt="Saad Bin Riaz">
-
 # Saad Bin Riaz
 
-### AI Engineer in Progress · Python Backend Developer · Agentic AI Builder
+### AI Engineer | Python Backend Developer
 
-I build practical AI applications with Python, FastAPI, RAG, AI agents, MCP, and LLMs.
+Building AI agents, RAG applications, MCP tools, and practical APIs with Python.
 
-[![Portfolio](https://img.shields.io/badge/GitHub-View_Projects-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/SaadRiaz99?tab=repositories)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saad-bin-riaz-pk)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:malik.saad.riaz.96@gmail.com)
-
-![Profile Views](https://komarev.com/ghpvc/?username=SaadRiaz99&label=Profile%20Views&color=2563EB&style=flat-square)
+[LinkedIn](https://www.linkedin.com/in/saad-bin-riaz-pk) · [Email](mailto:malik.saad.riaz.96@gmail.com) · [Repositories](https://github.com/SaadRiaz99?tab=repositories)
 
 </div>
 
----
+## About
 
-## About Me
+I build and study applied AI systems: agent workflows, retrieval, tool integrations, and the backend services that support them. My public repositories show hands-on work with FastAPI, Python, TypeScript, databases, and testing. I am open to junior AI engineering and Python backend opportunities, internships, and collaborations.
 
-I am an aspiring AI Engineer focused on building useful, understandable, and reliable AI products. My work combines AI engineering with Python backend development—from creating APIs to connecting LLMs with tools and real data.
+## Selected work
 
-- Building **AI agents, RAG systems, chatbots, and automation tools**
-- Developing REST APIs with **Python, FastAPI, Pydantic, and SQLAlchemy**
-- Exploring **MCP, OpenAI SDK, Ollama, and local/cloud LLMs**
-- Improving at **debugging, testing, software architecture, and deployment**
-- Open to **junior roles, internships, freelance projects, and collaboration**
-
-## Skills
-
-| Area | Technologies |
+| Project | What it demonstrates |
 |---|---|
-| **AI Engineering** | AI Agents, RAG, MCP, OpenAI SDK, Ollama, Prompt Engineering |
-| **Backend Development** | Python, FastAPI, REST APIs, Pydantic, SQLAlchemy |
-| **Data** | MySQL, JSON, CSV, Vector Search, Embeddings |
-| **Tools** | Git, GitHub, VS Code, PowerShell, uv, Uvicorn |
-| **Learning Next** | Testing, Docker, CI/CD, Cloud Deployment, System Design |
+| [VoltBridge](https://github.com/SaadRiaz99/VoltBridge) | MCP server for electrical telemetry, analytics, alerts, and operational tools, with automated tests. |
+| [Teaching Agent](https://github.com/SaadRiaz99/Teaching-Agent) | Teaching assistant with retrieval, document ingestion, API, and frontend experiments. |
+| [MySQL MCP](https://github.com/SaadRiaz99/Mysql-mcp) | Database tools with query validation, configuration, and tests. |
+| [Postgres MCP Server](https://github.com/SaadRiaz99/postgres-mcp-server) | PostgreSQL tools, permissions, query guards, and tests. |
+| [Personalized Shopping Agent](https://github.com/SaadRiaz99/Personalized-Shopping-Agent) | FastAPI shopping assistant with catalog, recommendations, and agent workflows. |
+| [Python Mastery](https://github.com/SaadRiaz99/Python-Mastery) | Python and FastAPI debugging exercises that document my learning process. |
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,mysql,git,github,vscode,powershell&theme=light" alt="Technology icons">
-</p>
+## Technical focus
 
-## Featured Projects
+- **AI:** agent workflows, retrieval augmented generation, MCP, embeddings, Ollama, and LLM tool use
+- **Backend:** Python, FastAPI, Pydantic, SQLAlchemy, REST APIs, and authentication
+- **Engineering:** Git, tests, debugging, Docker, and deployment practice
 
-### [Personalized Shopping Agent](https://github.com/SaadRiaz99/Personalized-Shopping-Agent)
+I aim to make these projects more reliable through clearer documentation, tests, and security reviews. The repositories show the implementation and its current stage; they are the best evidence of my work.
 
-An AI-powered shopping assistant focused on personalized product recommendations and agent-based workflows.
+## Contact
 
-`Python` `FastAPI` `AI Agents`
-
-### [RAG System](https://github.com/SaadRiaz99/Rag-System)
-
-A learning-focused retrieval system covering document loading, chunking, embeddings, semantic search, and grounded answers.
-
-`Python` `RAG` `Embeddings` `Semantic Search`
-
-### [WhatsApp Bot](https://github.com/SaadRiaz99/Whatsapp_Bot)
-
-A conversational automation project exploring chatbot logic, WhatsApp messaging, and backend integration.
-
-`Python` `FastAPI` `Automation`
-
-### [MCP Medical Tools](https://github.com/SaadRiaz99/MCP-Medical-Tools)
-
-Research and implementation work around Model Context Protocol tools for healthcare-oriented AI workflows.
-
-`MCP` `AI Tools` `Healthcare`
-
-<div align="center">
-
-[View all repositories →](https://github.com/SaadRiaz99?tab=repositories)
-
-</div>
-
-## Current Learning Path
-
-> **Python foundations → FastAPI backends → RAG systems → AI agents → MCP tools → Production AI**
-
-My current priority is learning to understand unfamiliar codebases, debug systematically, design clean backend structures, write useful tests, and deploy reliable AI applications.
-
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=SaadRiaz99&show_icons=true&theme=default&hide_border=true&title_color=2563EB&icon_color=2563EB&text_color=374151&rank_icon=github" alt="Saad's GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaadRiaz99&layout=compact&theme=default&hide_border=true&title_color=2563EB&text_color=374151&langs_count=6" alt="Most used languages">
-
-<img src="https://streak-stats.demolab.com?user=SaadRiaz99&theme=default&hide_border=true&ring=2563EB&fire=F59E0B&currStreakLabel=2563EB" alt="GitHub contribution streak">
-
-</div>
-
----
-
-<div align="center">
-
-### Let’s build useful AI products together.
-
-If you are working on an AI agent, RAG system, Python backend, chatbot, or automation project, feel free to connect.
-
-**Learn deeply · Build consistently · Solve real problems**
-
-</div>
+For AI engineering, backend work, or collaboration: [LinkedIn](https://www.linkedin.com/in/saad-bin-riaz-pk) or [email](mailto:malik.saad.riaz.96@gmail.com).
