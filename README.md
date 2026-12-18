@@ -1,20 +1,35 @@
 <div align="center">
 
-<img src="hero.svg" alt="Dotted portrait of Saad Bin Riaz" width="640" />
-
 # Saad Bin Riaz
 
-### AI Engineer | Python Backend Developer
+### AI Engineer · Python Backend Developer
 
-Building AI agents, RAG applications, MCP tools, and practical APIs with Python.
+I build applied AI systems — agents, retrieval pipelines, and the APIs that make them useful.
 
-[LinkedIn](https://www.linkedin.com/in/saad-bin-riaz-pk) · [Email](mailto:malik.saad.riaz.96@gmail.com) · [Repositories](https://github.com/SaadRiaz99?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saad-bin-riaz-pk)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:malik.saad.riaz.96@gmail.com)
+[![Repositories](https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SaadRiaz99?tab=repositories)
 
 </div>
 
 ## About
 
-I build and study applied AI systems: agent workflows, retrieval, tool integrations, and the backend services that support them. My public repositories show hands-on work with FastAPI, Python, TypeScript, databases, and testing. I am open to junior AI engineering and Python backend opportunities, internships, and collaborations.
+I'm a Python engineer focused on the practical side of AI: turning models into tools people can actually use. My projects explore agent orchestration, retrieval-augmented generation, MCP integrations, and the backend services that tie them together.
+
+What I bring:
+
+- Hands-on experience building Python services with FastAPI, Pydantic, and SQL databases
+- An interest in safe tool use — query validation, permissions, and clear failure modes
+- A habit of backing work with tests and documentation
+
+I'm open to junior AI engineering and Python backend roles, internships, and collaborations.
+
+## Technical focus
+
+- **AI & agents:** agent workflows, RAG, MCP, embeddings, Ollama, LLM tool use
+- **Backend:** Python, FastAPI, Pydantic, SQLAlchemy, REST APIs, authentication
+- **Data:** PostgreSQL, MySQL, query validation, database tooling
+- **Engineering:** Git, automated tests, debugging, Docker, deployment
 
 ## Selected work
 
@@ -27,24 +42,12 @@ I build and study applied AI systems: agent workflows, retrieval, tool integrati
 | [Personalized Shopping Agent](https://github.com/SaadRiaz99/Personalized-Shopping-Agent) | FastAPI shopping assistant with catalog, recommendations, and agent workflows. |
 | [Python Mastery](https://github.com/SaadRiaz99/Python-Mastery) | Python and FastAPI debugging exercises that document my learning process. |
 
-## Technical focus
+## Currently exploring
 
-- **AI:** agent workflows, retrieval augmented generation, MCP, embeddings, Ollama, and LLM tool use
-- **Backend:** Python, FastAPI, Pydantic, SQLAlchemy, REST APIs, and authentication
-- **Engineering:** Git, tests, debugging, Docker, and deployment practice
-
-I aim to make these projects more reliable through clearer documentation, tests, and security reviews. The repositories show the implementation and its current stage; they are the best evidence of my work.
-
-## Portrait asset
-
-The dotted portrait above is [`hero.svg`](hero.svg). To regenerate it after editing the artwork parameters:
-
-```bash
-python generate_portrait.py
-```
-
-The script writes `hero.svg` using a fixed random seed, so the output is reproducible.
+- Improving retrieval quality and grounding in teaching and shopping assistants
+- Making MCP tools safer with stricter query guards and permission checks
+- Strengthening the fundamentals: documentation, tests, and practical security reviews
 
 ## Contact
 
-For AI engineering, backend work, or collaboration: [LinkedIn](https://www.linkedin.com/in/saad-bin-riaz-pk) or [email](mailto:malik.saad.riaz.96@gmail.com).
+Have a project, role, or idea in mind? Reach out on [LinkedIn](https://www.linkedin.com/in/saad-bin-riaz-pk) or by [email](mailto:malik.saad.riaz.96@gmail.com).
