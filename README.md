@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td align="center" width="33%"><b>🎯 Focus</b><br>Applied AI & backend systems</td>
-<td align="center" width="33%"><b>⚙️ Building</b><br>Agents · RAG · MCP tools</td>
+<td align="center" width="33%"><b>🤖 Building</b><br>Agentic AI · RAG · MCP tools</td>
 <td align="center" width="33%"><b>🤝 Open to</b><br>Junior roles · internships · collaborations</td>
 </tr>
 </table>
@@ -47,7 +47,8 @@ I learn in public. Every repository is a checkpoint: some are careful implementa
 
 <ul>
 <li><b>Core:</b> Python, FastAPI, Pydantic</li>
-<li><b>Interest:</b> agents, retrieval, MCP</li>
+<li><b>Agentic AI:</b> tool use, guardrails, orchestration</li>
+<li><b>Automation:</b> test suites, repeatable scripts</li>
 <li><b>Data:</b> PostgreSQL, MySQL, SQLAlchemy</li>
 <li><b>Practice:</b> tests, docs, security reviews</li>
 <li><b>Mode:</b> building in public</li>
@@ -82,6 +83,7 @@ I learn in public. Every repository is a checkpoint: some are careful implementa
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-Tool%20use%20%26%20Orchestration-9B59B6?style=for-the-badge)
 
 </div>
 
@@ -104,6 +106,14 @@ I learn in public. Every repository is a checkpoint: some are careful implementa
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+</div>
+
+**Automation**
+
+<div align="center">
+
+![Automation](https://img.shields.io/badge/Automation-Tests%20%26%20Repeatable%20scripts-6F42C1?style=for-the-badge)
 
 </div>
 
@@ -178,6 +188,31 @@ I learn in public. Every repository is a checkpoint: some are careful implementa
 
 ---
 
+## 🤖 Agentic AI experience
+
+Most of my recent work is agentic in practice: a model does useful work by calling constrained tools, not by writing free-form prose. The recurring themes across my projects:
+
+| Area | What I've worked on |
+|---|---|
+| **Tool use** | Exposing telemetry and database operations as MCP tools with explicit contracts |
+| **Orchestration** | Chaining catalog, recommendation, and retrieval steps into agent workflows |
+| **Grounded answers** | Document ingestion and retrieval so responses stay tied to source material |
+| **Guardrails** | Query validation, permissions, and clear failure modes instead of prompt-only safety |
+| **Verification** | Automated tests around tools and the services behind them |
+
+The main lesson: the model is the easy part. Boundaries, validation, and test coverage are what make an agent worth trusting.
+
+## ⚙️ Automation
+
+Automation shows up in two places in my workflow:
+
+- **Automated verification** — test suites that run alongside MCP servers and API services, so a change to a tool contract fails loudly
+- **Repeatable scripts** — deterministic utilities with fixed inputs and seeds, designed to be rerun without manual cleanup
+
+I prefer automation that is boring: predictable, easy to rerun, and obvious when it breaks.
+
+---
+
 ## 🛠️ How I work
 
 1. **Shape the boundary.** Decide what the tool or endpoint promises before writing internals.
@@ -188,6 +223,7 @@ I learn in public. Every repository is a checkpoint: some are careful implementa
 ## 🔭 Currently exploring
 
 - **Retrieval quality** — chunking, grounding, and lightweight evaluation for assistants
+- **Agentic evaluation** — checking that tool-calling agents do the right thing, not just the plausible thing
 - **Tool safety** — tighter validation and permission boundaries in MCP servers
 - **Reliability** — broader tests, clearer docs, and practical security reviews
 
