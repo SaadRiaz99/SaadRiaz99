@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="hero.svg" alt="Dotted portrait of Saad Bin Riaz" width="640" />
+
 # Saad Bin Riaz
 
 ### AI Engineer | Python Backend Developer
@@ -32,6 +34,16 @@ I build and study applied AI systems: agent workflows, retrieval, tool integrati
 - **Engineering:** Git, tests, debugging, Docker, and deployment practice
 
 I aim to make these projects more reliable through clearer documentation, tests, and security reviews. The repositories show the implementation and its current stage; they are the best evidence of my work.
+
+## Portrait asset
+
+The dotted portrait above is [`hero.svg`](hero.svg). To regenerate it after editing the artwork parameters:
+
+```bash
+python generate_portrait.py
+```
+
+The script writes `hero.svg` using a fixed random seed, so the output is reproducible.
 
 ## Contact
 
